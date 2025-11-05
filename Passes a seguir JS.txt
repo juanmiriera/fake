@@ -1,0 +1,22 @@
+1.- El programa tiene que elegir una palabra para ser adivinada
+
+--> Array de palabra a adivinar
+
+	let LlistaParaules["latigo","sandia","pollo","chocolate","gas"];
+
+--> Cómo elegir un elemento aleatorio de un vector (DESPUÉS)
+
+	let ParaulaSecreta;
+
+--> Array con líneas de la palabra a adivinar (tantas líneas como letras)
+
+	let ParaulaOculta[];
+
+--> Número de fallos y número de aciertos
+
+	let NumErrades;
+	let NumEncerts;
+
+--> Lista (ARRAY) de letras ya dichas
+
+	let Llistatdelletres

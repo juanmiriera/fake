@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UD1.2 - Activitat 3 - El Joc del Penjat</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body onload="Inicialitzar()">
+   <main>
+        <h1 class="titulo">EL JOC DEL PENJAT</h1>
+        <div class="contenedor">
+            
+            <div class="contenedor1">
+                <img id="imagen" src="./img/A0.png" alt="" id="imagen" class="imagen">
+                <p id="palabra" class="palabra"></p>
+                <br>
+                <form>
+                    <input type="text" placeholder="Lletra" id="lletra" class="lletra">
+                </form>
+
+                <button id="boton" onclick="Enviar()" class="boton">ENVIAR</button>
+                <p id="solucion"></p>
+            </div>
+
+            <div class="contenedor2">
+                <h1 class="titlista">LLISTAT DE LLETRES</h1>
+                <p  id="lista_letras" class="lista_letras"></p>
+            </div>
+        </div>
+
+        <div id="guanyador">
+            <p id="win">Has Guanyat!</p><br>
+            <button class="botonfinal" id="boton" type="button" onclick="Inicialitzar()">AGAIN</button>
+        </div>
+
+        <div id="perdedor">
+            <p id="lose">Has Perdut!</p><br>
+            <button class="botonfinal" id="boton" type="button" onclick="Inicialitzar()">AGAIN</button>
+        </div>
+        
+    </main> 
+
+    <script src="JS/exercici1.2.3.js"></script>
+
+</body>
+</html>
